@@ -14,53 +14,53 @@
     padding-top: env(safe-area-inset-top, 0px);
     padding-bottom: env(safe-area-inset-bottom, 0px);
 
-    --bg: #F4F7FF;
+    --bg: #F7F9FC;
     --surface: #FFFFFF;
-    --ink: #101A3A;
-    --muted: #4A5675;
-    --blue: #0B3FE0;
+    --ink: #24364B;
+    --muted: #687B91;
+    --blue: #527DA8;
     --btn-text: #FFFFFF;
-    --line: #C7D3F2;
-    --grid: rgba(11, 63, 224, .09);
-    --grid-strong: rgba(11, 63, 224, .38);
-    --face-l: #DCE6FF;
-    --face-r: #B9CBFF;
-    --hole: #8FA9FF;
-    --band: #0B3FE0;
+    --line: #D7E1EC;
+    --grid: rgba(82, 125, 168, .055);
+    --grid-strong: rgba(82, 125, 168, .20);
+    --face-l: #E5EDF5;
+    --face-r: #D1DFEC;
+    --hole: #B5C9DC;
+    --band: #7898B8;
     --display: "Archivo", "Arial Black", "Helvetica Neue", Arial, sans-serif;
     --text: "IBM Plex Sans", "Segoe UI", Roboto, Arial, sans-serif;
   }
   @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) {
-      --bg: #0A1024;
-      --surface: #111A38;
-      --ink: #EEF2FF;
-      --muted: #A6B2D6;
-      --blue: #7E9BFF;
-      --btn-text: #0A1024;
-      --line: #26325E;
-      --grid: rgba(126, 155, 255, .10);
-      --grid-strong: rgba(126, 155, 255, .42);
-      --face-l: #17244F;
-      --face-r: #22336B;
-      --hole: #0A1024;
-      --band: #0B3FE0;
+      --bg: #172330;
+      --surface: #202F3E;
+      --ink: #EAF0F5;
+      --muted: #B0C0CE;
+      --blue: #9AB8D5;
+      --btn-text: #172330;
+      --line: #3B4D5D;
+      --grid: rgba(154, 184, 213, .07);
+      --grid-strong: rgba(154, 184, 213, .22);
+      --face-l: #263B4D;
+      --face-r: #314B60;
+      --hole: #172330;
+      --band: #7898B8;
     }
   }
   :root[data-theme="dark"] {
-    --bg: #0A1024;
-    --surface: #111A38;
-    --ink: #EEF2FF;
-    --muted: #A6B2D6;
-    --blue: #7E9BFF;
-    --btn-text: #0A1024;
-    --line: #26325E;
-    --grid: rgba(126, 155, 255, .10);
-    --grid-strong: rgba(126, 155, 255, .42);
-    --face-l: #17244F;
-    --face-r: #22336B;
-    --hole: #0A1024;
-    --band: #0B3FE0;
+    --bg: #172330;
+    --surface: #202F3E;
+    --ink: #EAF0F5;
+    --muted: #B0C0CE;
+    --blue: #9AB8D5;
+    --btn-text: #172330;
+    --line: #3B4D5D;
+    --grid: rgba(154, 184, 213, .07);
+    --grid-strong: rgba(154, 184, 213, .22);
+    --face-l: #263B4D;
+    --face-r: #314B60;
+    --hole: #172330;
+    --band: #7898B8;
   }
 
   *, *::before, *::after { box-sizing: inherit; }
@@ -205,27 +205,27 @@
   .web { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.4fr); gap: clamp(1.25rem, 3vw, 2.5rem); align-items: start; }
   .browser { border: 1.5px solid var(--line); border-radius: 8px; overflow: hidden; background: #fff; transition: max-width .4s cubic-bezier(.3,1,.5,1); max-width: 100%; margin-inline: auto; box-shadow: 8px 8px 0 var(--line); }
   .browser.is-mobile { max-width: 300px; }
-  .bar { display: flex; align-items: center; gap: .75rem; padding: .55rem .8rem; background: #E9EEFB; border-bottom: 1px solid #CDD7F2; }
+  .bar { display: flex; align-items: center; gap: .75rem; padding: .55rem .8rem; background: #EFF4F8; border-bottom: 1px solid #D7E1EC; }
   .dots { display: flex; gap: .3rem; }
-  .dots i { width: .6rem; height: .6rem; border-radius: 50%; background: #9AA8D0; display: block; }
-  .url { flex: 1; background: #fff; border-radius: 4px; padding: .15rem .6rem; font-size: .8rem; color: #4A5675; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .dots i { width: .6rem; height: .6rem; border-radius: 50%; background: #A9B9C8; display: block; }
+  .url { flex: 1; background: #fff; border-radius: 4px; padding: .15rem .6rem; font-size: .8rem; color: #687B91; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .mock { container-type: inline-size; color: #14203F; background: #fff; }
   .mock-in { animation: mockin .35s ease; }
   @keyframes mockin { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
   @media (prefers-reduced-motion: reduce) { .mock-in { animation: none; } }
   .m-nav { display: flex; align-items: center; justify-content: space-between; gap: .5rem; padding: .8rem 1rem; border-bottom: 1px solid #E5EAF7; font-size: .85rem; }
   .m-nav b { color: var(--acc); font-family: var(--display); font-weight: 800; font-stretch: 110%; }
-  .m-links { display: flex; gap: 1rem; color: #4A5675; }
+  .m-links { display: flex; gap: 1rem; color: #687B91; }
   .m-hero { position: relative; overflow: hidden; padding: 2rem 1.25rem 2.25rem; background: color-mix(in srgb, var(--acc) 11%, #fff); }
   .m-hero::after { content: ""; position: absolute; right: -2rem; top: -2rem; width: 9rem; height: 9rem; border-radius: 50%; background: var(--acc); opacity: .18; }
   .m-hero h4 { font-size: 1.5rem; max-width: 16ch; position: relative; z-index: 1; }
-  .m-hero p { max-width: 34ch; margin-top: .5rem; color: #4A5675; font-size: .95rem; position: relative; z-index: 1; }
+  .m-hero p { max-width: 34ch; margin-top: .5rem; color: #687B91; font-size: .95rem; position: relative; z-index: 1; }
   .m-btn { display: inline-block; margin-top: 1rem; padding: .5rem 1rem; background: var(--acc); color: #fff; border-radius: 4px; font-weight: 600; font-size: .9rem; position: relative; z-index: 1; }
   .m-body { padding: 1.25rem 1rem 1.5rem; display: grid; gap: .75rem; }
   .m-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: .75rem; }
   .m-card { border: 1px solid #DDE4F5; border-top: 4px solid var(--acc); padding: .75rem; border-radius: 4px; font-size: .85rem; }
   .m-card b { display: block; margin-bottom: .25rem; }
-  .m-card span { color: #4A5675; }
+  .m-card span { color: #687B91; }
   .m-row { display: flex; align-items: center; gap: .9rem; padding: .6rem .75rem; border: 1px solid #DDE4F5; border-radius: 4px; font-size: .9rem; }
   .m-date { flex: none; width: 2.9rem; text-align: center; background: var(--acc); color: #fff; border-radius: 4px; padding: .2rem 0; line-height: 1.1; }
   .m-date b { display: block; font-size: 1.1rem; }
@@ -655,7 +655,7 @@
               <h3>Impression 3D personnalisée</h3>
               <p>Donnez vie à vos idées : supports, pièces de remplacement, accessoires, objets décoratifs ou prototypes. Choisissez les dimensions, la couleur et la matière selon votre projet. Vous pouvez joindre votre fichier 3D ou décrire votre besoin dans la demande de devis.</p>
               <span class="shop-price">À partir de 10 € · devis selon le projet</span>
-              <button class="btn btn-primary shop-add" type="button" data-product="Impression 3D personnalisée">Ajouter au panier</button>
+              <button class="btn btn-primary shop-add" type="button" data-product="Impression 3D personnalisée">Choisir ce produit</button>
             </div>
           </article>
           <article class="shop-card shop-card-featured" data-category="drone">
@@ -668,7 +668,7 @@
               <h3>Prise de vues par drone</h3>
               <p>Mettez un lieu, un bien ou un projet en valeur grâce à des photos et vidéos aériennes. Présentez votre objectif, le lieu et la date souhaitée : je vous répondrai avec une proposition adaptée. Chaque mission est étudiée selon la météo, le site et la réglementation applicable.</p>
               <span class="shop-price">À partir de 30 € · devis selon la mission</span>
-              <button class="btn btn-primary shop-add" type="button" data-product="Prise de vues par drone">Ajouter au panier</button>
+              <button class="btn btn-primary shop-add" type="button" data-product="Prise de vues par drone">Choisir ce produit</button>
             </div>
           </article>
           <!-- AUTRES PRODUITS IMPRESSION 3D -->
@@ -682,7 +682,7 @@
               <h3>Support personnalisé</h3>
               <p>Support pour bureau, atelier, équipement ou objet du quotidien. Décrivez l'usage, les dimensions et la couleur souhaitée pour recevoir une proposition adaptée.</p>
               <span class="shop-price">Sur devis</span>
-              <button class="btn btn-primary shop-add" type="button" data-product="Support personnalisé imprimé en 3D">Ajouter au panier</button>
+              <button class="btn btn-primary shop-add" type="button" data-product="Support personnalisé imprimé en 3D">Choisir ce produit</button>
             </div>
           </article>
           <article class="shop-card shop-card-featured" data-category="3d">
@@ -695,7 +695,7 @@
               <h3>Pièce de remplacement</h3>
               <p>Petite pièce plastique difficile à retrouver : partagez des photos, les mesures et si possible le modèle de la pièce pour étudier sa reproduction.</p>
               <span class="shop-price">À partir de 10 € · devis selon la pièce</span>
-              <button class="btn btn-primary shop-add" type="button" data-product="Pièce de remplacement imprimée en 3D">Ajouter au panier</button>
+              <button class="btn btn-primary shop-add" type="button" data-product="Pièce de remplacement imprimée en 3D">Choisir ce produit</button>
             </div>
           </article>
 
@@ -710,7 +710,7 @@
               <h3>Photographie aérienne</h3>
               <p>Une vue originale d'un lieu, d'un bâtiment ou d'un événement. Indiquez le lieu, le type de photo souhaité et la date envisagée.</p>
               <span class="shop-price">À partir de 30 € · selon le lieu</span>
-              <button class="btn btn-primary shop-add" type="button" data-product="Photographie aérienne par drone">Ajouter au panier</button>
+              <button class="btn btn-primary shop-add" type="button" data-product="Photographie aérienne par drone">Choisir ce produit</button>
             </div>
           </article>
           <article class="shop-card shop-card-featured" data-category="drone">
@@ -723,7 +723,7 @@
               <h3>Vidéo aérienne</h3>
               <p>Des images en mouvement pour présenter un site, un projet ou une activité. Précisez la durée souhaitée, le lieu et l'utilisation prévue.</p>
               <span class="shop-price">Sur devis</span>
-              <button class="btn btn-primary shop-add" type="button" data-product="Vidéo aérienne par drone">Ajouter au panier</button>
+              <button class="btn btn-primary shop-add" type="button" data-product="Vidéo aérienne par drone">Choisir ce produit</button>
             </div>
           </article>
           <article class="shop-card shop-card-featured" data-category="repair">
@@ -736,7 +736,7 @@
               <h3>Réparation d'objet</h3>
               <p>Donnez une seconde vie à vos objets : diagnostic, petite réparation et recherche d'une solution adaptée.</p>
               <span class="shop-price">À partir de 15 €</span>
-              <button class="btn btn-primary shop-add" type="button" data-product="Réparation d'objet">Ajouter au panier</button>
+              <button class="btn btn-primary shop-add" type="button" data-product="Réparation d'objet">Choisir ce produit</button>
             </div>
           </article>
           <article class="shop-card shop-card-featured" data-category="fishing">
@@ -749,26 +749,18 @@
               <h3>Entretien de moulinet</h3>
               <p>Nettoyage et graissage de moulinet. Les options et éventuelles pièces complémentaires sont précisées avec vous.</p>
               <span class="shop-price">À partir de 15 €</span>
-              <button class="btn btn-primary shop-add" type="button" data-product="Entretien de moulinet">Ajouter au panier</button>
+              <button class="btn btn-primary shop-add" type="button" data-product="Entretien de moulinet">Choisir ce produit</button>
             </div>
           </article>
         </div>
         <p class="shop-photo-help">Photos à personnaliser : remplacez les fichiers visuels dans <code>images/boutique/</code> par vos propres photos, puis adaptez les chemins <code>src</code> si nécessaire. Les descriptions sont directement modifiables dans le code HTML.</p>
         <aside class="shop-cart" aria-labelledby="cart-title">
           <h3 id="cart-title">Votre demande</h3>
-          <p class="shop-note">Les tarifs affichés sont indicatifs. Aucun paiement n'est effectué sur le site : la commande sera confirmée après échange par e-mail.</p>
-          <ul class="cart-list" id="cartList"><li class="shop-empty">Votre panier est vide.</li></ul>
-          <form id="shopOrder" class="shop-fields">
-            <label for="shopName">Votre nom<input id="shopName" name="name" autocomplete="name" required></label>
-            <label for="shopEmail">Votre adresse e-mail<input id="shopEmail" name="email" type="email" autocomplete="email" required></label>
-            <label for="shopMode">Mode souhaité
-              <select id="shopMode" name="mode"><option>À définir ensemble</option><option>Retrait à Saint-Malo</option><option>Livraison (à étudier)</option></select>
-            </label>
-            <label for="shopDetails">Précisions / personnalisation<textarea id="shopDetails" name="details" rows="3" placeholder="Dimensions, couleur, quantité, délai, lien ou fichier à fournir…"></textarea></label>
-            <button class="btn btn-primary" type="submit">Envoyer ma demande par e-mail</button>
-          </form>
-          <p class="shop-note" id="shopStatus" role="status" aria-live="polite">Le bouton ouvrira votre logiciel de messagerie avec la demande préremplie.</p>
+          <p class="shop-note">Sélectionnez un produit : il sera ajouté automatiquement au message du formulaire de contact, juste en dessous.</p>
+          <a class="btn btn-primary" href="#contact">Accéder au formulaire de contact</a>
+          <p class="shop-note" id="shopStatus" role="status" aria-live="polite">Aucun produit sélectionné pour le moment.</p>
         </aside>
+
       </div>
     </div>
   </section>
@@ -1382,27 +1374,22 @@
   })();
 
 
-  /* ---------- Boutique : panier local + demande par e-mail ---------- */
+  /* ---------- Boutique : transfert des produits vers le message de contact ---------- */
   (function shop() {
-    var cart = [];
-    var list = $("cartList"), form = $("shopOrder"), status = $("shopStatus");
-    function renderCart() {
-      list.innerHTML = "";
-      if (!cart.length) {
-        var empty = document.createElement("li"); empty.className = "shop-empty"; empty.textContent = "Votre panier est vide."; list.appendChild(empty); return;
-      }
-      cart.forEach(function (name, index) {
-        var li = document.createElement("li");
-        var label = document.createElement("span"); label.textContent = name;
-        var remove = document.createElement("button"); remove.type = "button"; remove.className = "cart-remove"; remove.textContent = "Retirer"; remove.setAttribute("aria-label", "Retirer " + name);
-        remove.addEventListener("click", function () { cart.splice(index, 1); renderCart(); });
-        li.appendChild(label); li.appendChild(remove); list.appendChild(li);
-      });
-    }
+    var selected = [];
+    var status = $("shopStatus");
     document.querySelectorAll(".shop-add").forEach(function (button) {
       button.addEventListener("click", function () {
-        cart.push(button.getAttribute("data-product")); renderCart();
-        status.textContent = "Ajouté à votre demande.";
+        var product = button.getAttribute("data-product");
+        if (selected.indexOf(product) === -1) selected.push(product);
+        var details = $("details");
+        var marker = "Produits sélectionnés :";
+        var lines = selected.map(function (name) { return "- " + name; }).join("\\n");
+        var existing = details.value.split(marker)[0].trim();
+        details.value = (existing ? existing + "\\n\\n" : "") + marker + "\\n" + lines;
+        status.textContent = "Produit ajouté au message : " + product + ". Vous pouvez compléter votre demande dans le formulaire de contact.";
+        $("contact").scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth" });
+        setTimeout(function () { try { details.focus({ preventScroll: true }); } catch (e) { details.focus(); } }, 500);
       });
     });
     document.querySelectorAll("[data-shop-filter]").forEach(function (button) {
@@ -1414,21 +1401,5 @@
         });
       });
     });
-    form.addEventListener("submit", function (event) {
-      event.preventDefault();
-      if (!cart.length) { status.textContent = "Ajoutez au moins une prestation avant d'envoyer votre demande."; return; }
-      var name = $("shopName").value.trim(), email = $("shopEmail").value.trim();
-      var mode = $("shopMode").value, details = $("shopDetails").value.trim();
-      var body = "Bonjour,\n\nJe souhaite obtenir des informations / un devis pour :\n- " + cart.join("\n- ");
-      body += "\n\nNom : " + name + "\nE-mail : " + email + "\nMode souhaité : " + mode;
-      if (details) body += "\n\nPrécisions :\n" + details;
-      body += "\n\nMerci !";
-      var subject = "Demande Meka Print - " + cart.length + " prestation(s)";
-      window.location.href = "mailto:" + CONTACT.email + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
-      status.textContent = "Votre messagerie devrait s'ouvrir avec votre demande. Vérifiez le message puis envoyez-le.";
-    });
   })();
-
-</script>
-</body>
-</html>
+>
